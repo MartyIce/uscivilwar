@@ -453,6 +453,7 @@ function App({ topic, topics, onTopicChange }: AppProps) {
               <>
             <button
               onClick={() => setShowCommanderSelector(!showCommanderSelector)}
+              data-help="track-armies"
               className={`px-3 py-2 rounded-lg shadow-md flex items-center gap-2 transition-colors ${
                 selectedCommanders.length > 0
                   ? 'bg-blue-600 text-white hover:bg-blue-700'
@@ -471,6 +472,7 @@ function App({ topic, topics, onTopicChange }: AppProps) {
             {selectedCommanders.length > 0 && (
               <button
                 onClick={() => setShowTroopStrength(!showTroopStrength)}
+                data-help="troop-strength"
                 className={`px-3 py-2 rounded-lg shadow-md flex items-center gap-2 transition-colors ${
                   showTroopStrength
                     ? 'bg-green-600 text-white hover:bg-green-700'
@@ -491,6 +493,7 @@ function App({ topic, topics, onTopicChange }: AppProps) {
             {topic.features.cities && (
             <button
               onClick={() => setShowCities(!showCities)}
+              data-help="cities"
               className={`px-3 py-2 rounded-lg shadow-md flex items-center gap-2 transition-colors ${
                 showCities
                   ? 'bg-purple-600 text-white hover:bg-purple-700'
@@ -524,6 +527,7 @@ function App({ topic, topics, onTopicChange }: AppProps) {
               setShowBattlesBrowser(!showBattlesBrowser);
               setShowPeopleBrowser(false);
             }}
+            data-help="battles-browser"
             className={`absolute top-4 ${topic.features.people ? 'right-32' : 'right-4'} z-[1000] px-3 py-2 rounded-lg shadow-md flex items-center gap-2 transition-colors ${
               showBattlesBrowser
                 ? 'bg-amber-600 text-white hover:bg-amber-700'
@@ -555,6 +559,7 @@ function App({ topic, topics, onTopicChange }: AppProps) {
               setShowPeopleBrowser(!showPeopleBrowser);
               setShowBattlesBrowser(false);
             }}
+            data-help="people-browser"
             className={`absolute top-4 right-4 z-[1000] px-3 py-2 rounded-lg shadow-md flex items-center gap-2 transition-colors ${
               showPeopleBrowser
                 ? 'bg-amber-600 text-white hover:bg-amber-700'

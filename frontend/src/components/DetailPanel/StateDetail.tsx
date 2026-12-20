@@ -136,6 +136,7 @@ export default function StateDetail({ state, onBattleClick }: StateDetailProps) 
                 <button
                   key={index}
                   onClick={() => onBattleClick?.(battle)}
+                  data-help="state-battle"
                   className="px-2 py-1 text-xs bg-gray-100 text-gray-700 rounded hover:bg-blue-100 hover:text-blue-700 transition-colors cursor-pointer"
                 >
                   {battle}

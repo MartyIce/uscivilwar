@@ -60,6 +60,7 @@ export default function BattleTimeline({
             <div className="flex items-center gap-1">
               <button
                 onClick={onPrev}
+                data-help="snapshot-prev"
                 disabled={!canGoPrev}
                 className={`w-8 h-8 flex items-center justify-center rounded-full transition-colors ${
                   canGoPrev
@@ -74,6 +75,7 @@ export default function BattleTimeline({
               </button>
               <button
                 onClick={onNext}
+                data-help="snapshot-next"
                 disabled={!canGoNext}
                 className={`w-8 h-8 flex items-center justify-center rounded-full transition-colors ${
                   canGoNext
@@ -134,6 +136,7 @@ export default function BattleTimeline({
                     <button
                       key={snapshot.id}
                       onClick={() => onSnapshotSelect(index)}
+                      data-help="snapshot"
                       className={`flex flex-col items-center p-2 rounded-lg transition-all ${
                         isSelected
                           ? 'bg-blue-100 border-2 border-blue-500'

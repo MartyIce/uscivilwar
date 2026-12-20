@@ -175,7 +175,7 @@ export default function TimelineBar({
   return (
     <div className="bg-white border-t border-gray-200 shadow-lg">
       {/* Event density indicator */}
-      <div className="h-8 bg-gray-100 flex items-end px-4">
+      <div className="h-8 bg-gray-100 flex items-end px-4" data-help="density">
         {Array.from({ length: endYear - startYear + 1 }, (_, i) => {
           const year = startYear + i;
           const count = eventsByYear[year] || 0;
@@ -204,6 +204,7 @@ export default function TimelineBar({
             {/* Previous event button */}
             <button
               onClick={onPrevEvent}
+              data-help="prev-event"
               className="w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300 text-gray-700 transition-colors"
               title="Previous event"
             >
@@ -215,6 +216,7 @@ export default function TimelineBar({
             {/* Play/Pause button */}
             <button
               onClick={onPlayToggle}
+              data-help="play"
               className="w-10 h-10 flex items-center justify-center rounded-full bg-blue-500 hover:bg-blue-600 text-white transition-colors"
               title={isPlaying ? 'Pause' : 'Play'}
             >
@@ -233,6 +235,7 @@ export default function TimelineBar({
             {/* Next event button */}
             <button
               onClick={onNextEvent}
+              data-help="next-event"
               className="w-8 h-8 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300 text-gray-700 transition-colors"
               title="Next event"
             >
@@ -243,7 +246,7 @@ export default function TimelineBar({
           </div>
 
           {/* Current date display */}
-          <div className="min-w-[180px] text-center">
+          <div className="min-w-[180px] text-center" data-help="current-date">
             <p className="text-lg font-semibold text-gray-800">
               {formatDate(currentDate)}
             </p>
@@ -269,6 +272,7 @@ export default function TimelineBar({
           {/* Left scroll arrow */}
           <button
             onClick={() => scrollBy('left')}
+            data-help="battles-scroll"
             className={`p-1 rounded transition-all ${
               scrollState.left
                 ? 'text-gray-600 hover:bg-gray-200 hover:text-gray-900'
@@ -306,6 +310,8 @@ export default function TimelineBar({
                     <button
                       key={battle.id}
                       onClick={() => handleBattleClick(battle)}
+                      data-help="major-battle"
+                      data-deepdive={getDeepDiveId(battle.name) ? 'yes' : undefined}
                       className={`
                         px-2.5 py-1 rounded text-xs whitespace-nowrap transition-all
                         ${isNearest
@@ -336,6 +342,7 @@ export default function TimelineBar({
           {/* Right scroll arrow */}
           <button
             onClick={() => scrollBy('right')}
+            data-help="battles-scroll"
             className={`p-1 rounded transition-all ${
               scrollState.right
                 ? 'text-gray-600 hover:bg-gray-200 hover:text-gray-900'

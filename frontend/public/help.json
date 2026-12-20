@@ -1,0 +1,277 @@
+{
+  "app": "uscivilwar",
+  "tips": [
+    {
+      "id": "showcase-link",
+      "text": "Go back to the showcase page that lists all of my apps."
+    },
+    {
+      "id": "topic",
+      "text": "Pick which war the map, timeline, people and battles show. Your filters reset to that war's dates.",
+      "options": {
+        "uscivilwar": "American Civil War (1861-1865): the most detail. It has the Gettysburg deep dive, army tracking, cities, and the Union and Confederate command charts.",
+        "usrevolution": "American Revolution (1775-1783): battles, sieges and key people of the War of Independence, with army tracking for Washington, Cornwallis and others."
+      }
+    },
+    {
+      "id": "filters-toggle",
+      "text": "Show or hide the filter panel on the left. Use the filters to see only some kinds of events, a shorter span of dates, or one theater of the war. Hide the panel to give the map more room."
+    },
+    {
+      "id": "about",
+      "text": "Open a short description of this app, its features and a few quick tips."
+    },
+    {
+      "id": "filters-reset",
+      "text": "Undo all filters: every event type, the full date range of the war, and all theaters. Use it when the map shows less than you expect."
+    },
+    {
+      "id": "event-type",
+      "text": "Show or hide this kind of event on the map, the timeline and the next/previous steps. The dot color is the color of its marker on the map.",
+      "optionsBy": "data-type",
+      "listAll": false,
+      "options": {
+        "battle": "Battles: large fights between armies in the field. Keep this on for the main story of the war.",
+        "siege": "Sieges: an army surrounds a city or fort to starve it out or wear it down (for example Vicksburg or Petersburg). Can last weeks or months.",
+        "raid": "Raids: fast attacks, often by cavalry, deep behind the lines to cut railroads, take supplies or cause alarm.",
+        "skirmish": "Skirmishes: small, short fights. Turn them off to clear the map and see only the big events.",
+        "surrender": "Surrenders: the moments when an army or a fort gave up, such as Appomattox. Use them to see how the war ended.",
+        "treaty": "Treaties: formal agreements between governments, such as the Treaty of Paris that ended the Revolution.",
+        "proclamation": "Proclamations: important government orders, such as the Emancipation Proclamation. Not fights, but turning points.",
+        "election": "Elections: votes that shaped the war, such as the 1864 presidential election."
+      }
+    },
+    {
+      "id": "types-all",
+      "text": "Turn on every event type."
+    },
+    {
+      "id": "types-none",
+      "text": "Turn off every event type. Then tick only the ones you want, for example only sieges."
+    },
+    {
+      "id": "date-from",
+      "text": "The earliest date of events to load. Move it later to study one part of the war, for example only 1863. The timeline still covers the whole war."
+    },
+    {
+      "id": "date-to",
+      "text": "The latest date of events to load. Move it earlier to stop at a point in the war. Play stops when it gets to this date."
+    },
+    {
+      "id": "theater",
+      "text": "A theater is a large region where armies fought as one campaign. Pick one to see only its events.",
+      "optionsBy": "data-theater",
+      "listAll": false,
+      "options": {
+        "all": "All theaters: show events everywhere. This is the default.",
+        "Eastern": "Eastern Theater: Virginia, Maryland and Pennsylvania. Lee against the Army of the Potomac: Bull Run, Antietam, Gettysburg, the Overland Campaign.",
+        "Western": "Western Theater: between the Appalachians and the Mississippi. Grant and Sherman: Shiloh, Vicksburg, Chattanooga, Atlanta.",
+        "Trans-Mississippi": "Trans-Mississippi: west of the Mississippi River (Missouri, Arkansas, Louisiana, Texas and the territories). Smaller armies, often raids and guerrilla fighting.",
+        "Lower Seaboard": "Lower Seaboard: the coasts of the Carolinas, Georgia and Florida, and the Gulf. Mostly forts, ports and the Union blockade.",
+        "Pacific Coast": "Pacific Coast: California, Oregon and the far West. Very few events.",
+        "Northern": "Northern Theater: New England, New York and Canada. The start of the war (Lexington, Boston) and Saratoga.",
+        "Middle": "Middle Colonies: New York City, New Jersey and Pennsylvania. Washington's campaigns of 1776-1778: Trenton, Brandywine, Monmouth.",
+        "Southern": "Southern Theater: the Carolinas, Georgia and Virginia. The later war: Charleston, Camden, Cowpens, and Yorktown."
+      }
+    },
+    {
+      "id": "track-armies",
+      "text": "Open a list of commanders. Tick a commander to draw the path of his army on the map, up to the date on the timeline. Use it to follow a campaign, for example Sherman's march to the sea.\n\nThe number shows how many you track now."
+    },
+    {
+      "id": "troop-strength",
+      "text": "Size the army markers by the number of men, and show the troop count on each one. Use it to compare how big the armies were at each point."
+    },
+    {
+      "id": "cities",
+      "text": "Show or hide the major cities on the map. Click a city to read about its part in the war. Hide them for a cleaner map."
+    },
+    {
+      "id": "battles-browser",
+      "text": "Open a searchable list of every battle and event. Use it to find a battle by name, place or year when you do not know where it is on the map."
+    },
+    {
+      "id": "people-browser",
+      "text": "Open a searchable list of the key people: generals, leaders and others. Use it to find a person and read about them."
+    },
+    {
+      "id": "panel-close",
+      "text": "Close this panel."
+    },
+    {
+      "id": "commander",
+      "text": "Tick to draw the path of {data-commander}'s army on the map. The colored dot is the color of the path. Paths are estimates that connect his battles in date order."
+    },
+    {
+      "id": "battles-search",
+      "text": "Type part of a name, a place, a state, a campaign or a year (for example \"1863\" or \"Virginia\") to narrow the list."
+    },
+    {
+      "id": "battles-result",
+      "text": "Show only battles with this result. The number is how many there are.",
+      "optionsBy": "data-result",
+      "listAll": false,
+      "options": {
+        "all": "All: every battle, whatever the result.",
+        "union": "Union: battles the Union won. Use it to see where the North was winning.",
+        "confederate": "Confed.: battles the Confederacy won. Use it to see where the South was winning.",
+        "other": "Other: battles with no clear winner, and every result that is not a Union or Confederate win. In the American Revolution, all battles are here (American, British and inconclusive)."
+      }
+    },
+    {
+      "id": "deep-dive-only",
+      "text": "Show only battles that have a deep dive: an hour-by-hour view with the units on a close-up map."
+    },
+    {
+      "id": "battle-row",
+      "text": "Open this battle: the map goes to it and the panel on the right shows its details."
+    },
+    {
+      "id": "people-search",
+      "text": "Type part of a name, a rank or a word from the biography (for example \"cavalry\") to narrow the list."
+    },
+    {
+      "id": "people-side",
+      "text": "Show only people from one side. The number is how many there are.",
+      "optionsBy": "data-side",
+      "listAll": false,
+      "options": {
+        "all": "All: people from both sides.",
+        "union": "Union: people who fought or served for the North.",
+        "confederate": "Confederate: people who fought or served for the South."
+      }
+    },
+    {
+      "id": "person-row",
+      "text": "Show or hide a short biography in this list. Click the name to open the full details instead."
+    },
+    {
+      "id": "person-open",
+      "text": "Open this person's full details in the panel on the right: rank, side, biography and the events they were in."
+    },
+    {
+      "id": "wikipedia",
+      "text": "Open this person's Wikipedia article in a new tab."
+    },
+    {
+      "id": "density",
+      "text": "How many events there are in each year. A tall bar means a busy year. Use it to see when the fighting was heaviest."
+    },
+    {
+      "id": "prev-event",
+      "text": "Go to the event before the selected one, in date order. The map moves to it and the details open. Use it to step through the war one event at a time."
+    },
+    {
+      "id": "play",
+      "text": "Play or pause the timeline. The date moves forward and events show on the map as they happen, then fade out about 6 months later. Use it to watch the war unfold."
+    },
+    {
+      "id": "next-event",
+      "text": "Go to the next event in date order. The map moves to it and the details open. Play stops."
+    },
+    {
+      "id": "current-date",
+      "text": "The date the map shows now. The map shows the events of the 6 months up to this date."
+    },
+    {
+      "id": "timeline-slider",
+      "text": "Drag to jump to any date in the war. The map shows the events of the 6 months up to that date, and the tracked army paths up to that date."
+    },
+    {
+      "id": "battles-scroll",
+      "text": "Scroll the list of major battles left or right."
+    },
+    {
+      "id": "major-battle",
+      "text": "One of the major battles. Click it to jump the timeline to its date and open its details.\n\nBlue: the battle nearest to the current date. Light blue: in the last 6 months, so on the map now. Gray: earlier. Pale: not yet.",
+      "extra": [
+        {
+          "if": "[data-deepdive]",
+          "text": "The badge means this battle has a deep dive. Open it from the details panel."
+        }
+      ]
+    },
+    {
+      "id": "detail-back",
+      "text": "Go back to what you looked at before (a battle, a person, a city or a state)."
+    },
+    {
+      "id": "detail-forward",
+      "text": "Go forward again after you went back."
+    },
+    {
+      "id": "detail-close",
+      "text": "Close the details panel to give the map more room."
+    },
+    {
+      "id": "event-person",
+      "text": "Open this commander's details: rank, side, biography and the other events they were in."
+    },
+    {
+      "id": "deep-dive",
+      "text": "Open the deep dive for this battle: an hour-by-hour view with a close-up map of where each unit was, and what happened at each step. Use it to understand how the battle was fought."
+    },
+    {
+      "id": "org-chart-open",
+      "text": "Open the command structure of this side (who commanded which army, corps and division), with this person highlighted."
+    },
+    {
+      "id": "person-event",
+      "text": "Open this event: the map goes to it and its details show here."
+    },
+    {
+      "id": "state-battle",
+      "text": "Open this battle in the details panel and show it on the map."
+    },
+    {
+      "id": "org-person",
+      "text": "Open this person's details."
+    },
+    {
+      "id": "org-expand",
+      "text": "Show or hide the commands under this one."
+    },
+    {
+      "id": "org-close",
+      "text": "Close the command structure and go back to the map."
+    },
+    {
+      "id": "org-slider",
+      "text": "Drag to change the date. The chart shows who held each command on that date, so you can see how the command changed over the war."
+    },
+    {
+      "id": "deep-back",
+      "text": "Leave the deep dive and go back to the main map."
+    },
+    {
+      "id": "snapshot-prev",
+      "text": "Go to the step before this one in the battle."
+    },
+    {
+      "id": "snapshot-next",
+      "text": "Go to the next step in the battle. Use the two arrows to walk through the battle in order."
+    },
+    {
+      "id": "snapshot",
+      "text": "One step in the battle, at the time shown. Click it to see where the units were then and what happened. The number is how many events are in this step."
+    },
+    {
+      "id": "deep-event",
+      "text": "One thing that happened in this step of the battle.",
+      "extra": [
+        {
+          "if": "[data-located]",
+          "text": "Click it to show where it happened on the map."
+        }
+      ]
+    },
+    {
+      "selector": ".leaflet-control-zoom-in",
+      "text": "Zoom in on the map. You can also scroll the mouse wheel or pinch."
+    },
+    {
+      "selector": ".leaflet-control-zoom-out",
+      "text": "Zoom out on the map."
+    }
+  ]
+}

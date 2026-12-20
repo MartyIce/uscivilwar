@@ -31,6 +31,7 @@ function NavigationHeader({
           <>
             <button
               onClick={onGoBack}
+              data-help="detail-back"
               disabled={!canGoBack}
               className={`p-1.5 rounded transition-colors ${
                 canGoBack
@@ -45,6 +46,7 @@ function NavigationHeader({
             </button>
             <button
               onClick={onGoForward}
+              data-help="detail-forward"
               disabled={!canGoForward}
               className={`p-1.5 rounded transition-colors ${
                 canGoForward
@@ -62,6 +64,7 @@ function NavigationHeader({
       </div>
       <button
         onClick={onClose}
+        data-help="detail-close"
         className="p-1.5 rounded text-gray-500 hover:bg-gray-200 hover:text-gray-900 transition-colors"
         title="Close"
       >

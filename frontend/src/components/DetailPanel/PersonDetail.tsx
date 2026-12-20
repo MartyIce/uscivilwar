@@ -84,6 +84,7 @@ export default function PersonDetail({ person, onEventClick, onSideClick }: Pers
           <div className="flex flex-wrap gap-2 mt-2">
             {person.side && (
               <button
+                data-help="org-chart-open"
                 onClick={() => onSideClick?.(person.side as Side, personNameToSlug(person.name))}
                 className={`px-2 py-1 text-xs font-medium rounded ${getSideBadgeColor(person.side)} hover:ring-2 hover:ring-offset-1 ${
                   person.side === 'union' ? 'hover:ring-blue-400' : 'hover:ring-gray-400'
@@ -143,6 +144,7 @@ export default function PersonDetail({ person, onEventClick, onSideClick }: Pers
                 <button
                   key={event.event_id}
                   onClick={() => onEventClick?.(event.event_id)}
+                  data-help="person-event"
                   className="w-full text-left px-3 py-2 bg-gray-50 hover:bg-gray-100 rounded text-sm transition-colors"
                 >
                   <span className="font-medium text-gray-800">{event.event_name}</span>

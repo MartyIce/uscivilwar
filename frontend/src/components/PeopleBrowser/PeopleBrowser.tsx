@@ -54,6 +54,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
           </h2>
           <button
             onClick={onClose}
+            data-help="panel-close"
             className="text-gray-400 hover:text-gray-600 text-xl leading-none"
           >
             ×
@@ -64,6 +65,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
         <input
           type="text"
           placeholder="Search by name, rank, or bio..."
+          data-help="people-search"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -74,6 +76,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
         <div className="flex gap-1 mt-3">
           <button
             onClick={() => setFilterSide('all')}
+            data-help="people-side" data-side="all"
             className={`flex-1 px-2 py-1.5 text-xs font-medium rounded transition-colors ${
               filterSide === 'all'
                 ? 'bg-gray-800 text-white'
@@ -84,6 +87,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
           </button>
           <button
             onClick={() => setFilterSide('union')}
+            data-help="people-side" data-side="union"
             className={`flex-1 px-2 py-1.5 text-xs font-medium rounded transition-colors ${
               filterSide === 'union'
                 ? 'bg-blue-600 text-white'
@@ -94,6 +98,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
           </button>
           <button
             onClick={() => setFilterSide('confederate')}
+            data-help="people-side" data-side="confederate"
             className={`flex-1 px-2 py-1.5 text-xs font-medium rounded transition-colors ${
               filterSide === 'confederate'
                 ? 'bg-gray-600 text-white'
@@ -122,6 +127,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
                 <div key={person.id} className="hover:bg-gray-50">
                   <button
                     onClick={() => setExpandedPersonId(isExpanded ? null : person.id)}
+                    data-help="person-row"
                     className="w-full text-left p-3"
                   >
                     <div className="flex items-start gap-3">
@@ -138,6 +144,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
                               e.stopPropagation();
                               onPersonSelect?.(person.name);
                             }}
+                            data-help="person-open"
                             className="font-medium text-blue-600 hover:text-blue-800 hover:underline truncate text-left"
                           >
                             {person.name}
@@ -194,6 +201,7 @@ export default function PeopleBrowser({ topicId, isOpen, onClose, onPersonSelect
                         {person.wikipedia_url && (
                           <a
                             href={person.wikipedia_url}
+                            data-help="wikipedia"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-block mt-2 text-blue-600 hover:text-blue-800 text-xs"

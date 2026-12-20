@@ -58,6 +58,7 @@ export default function TimelineSlider({
       {/* Slider track */}
       <input
         type="range"
+        data-help="timeline-slider"
         min={minValue}
         max={maxValue}
         value={currentValue}

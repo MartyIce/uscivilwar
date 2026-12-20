@@ -67,6 +67,7 @@ function OrgNode({ position, level, onPersonClick, side, highlightedPersonSlug }
           position.personSlug ? `cursor-pointer ${hoverColor}` : ''
         }`}
         onClick={() => position.personSlug && onPersonClick?.(position.personSlug)}
+        data-help={position.personSlug ? 'org-person' : undefined}
       >
         {/* Expand/collapse toggle */}
         {hasChildren && (
@@ -75,6 +76,7 @@ function OrgNode({ position, level, onPersonClick, side, highlightedPersonSlug }
               e.stopPropagation();
               setExpanded(!expanded);
             }}
+            data-help="org-expand"
             className="w-5 h-5 flex items-center justify-center text-gray-400 hover:text-gray-600"
           >
             <svg
@@ -200,6 +202,7 @@ export default function OrgChart({ side, initialDate, highlightedPersonSlug, onP
           </div>
           <button
             onClick={onClose}
+            data-help="org-close"
             className="p-2 hover:bg-white/20 rounded-lg transition-colors"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -238,6 +241,7 @@ export default function OrgChart({ side, initialDate, highlightedPersonSlug, onP
             <div className="flex-1 relative">
               <input
                 type="range"
+                data-help="org-slider"
                 min="0"
                 max="100"
                 value={sliderValue}

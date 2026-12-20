@@ -23,6 +23,7 @@ export default function UnknownPersonDetail({ name, onBack }: UnknownPersonDetai
       {onBack && (
         <button
           onClick={onBack}
+          data-help="detail-back"
           className="absolute top-4 left-4 z-10 flex items-center gap-1 px-3 py-1.5 bg-white/90 rounded-lg shadow-sm text-sm text-gray-600 hover:bg-white hover:text-gray-900 transition-colors"
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

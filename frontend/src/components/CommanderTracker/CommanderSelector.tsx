@@ -33,6 +33,7 @@ export default function CommanderSelector({
         <h3 className="font-bold text-gray-800">Track Army Movements</h3>
         <button
           onClick={onClose}
+          data-help="panel-close"
           className="text-gray-400 hover:text-gray-600 text-xl leading-none"
         >
           &times;
@@ -57,6 +58,8 @@ export default function CommanderSelector({
               {group.list.map((commander) => (
                 <label
                   key={commander.name}
+                  data-help="commander"
+                  data-commander={commander.name}
                   className="flex items-center gap-2 cursor-pointer hover:bg-gray-50 p-1 rounded"
                 >
                   <input

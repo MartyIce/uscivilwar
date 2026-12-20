@@ -52,6 +52,7 @@ export default function FilterSidebar({
           {hasActiveFilters && (
             <button
               onClick={onReset}
+              data-help="filters-reset"
               className="text-xs text-blue-600 hover:underline"
             >
               Reset All
@@ -69,10 +70,12 @@ export default function FilterSidebar({
             {EVENT_TYPES.map((type) => (
               <label
                 key={type.value}
+                data-help="event-type"
                 className="flex items-center gap-2 cursor-pointer group"
               >
                 <input
                   type="checkbox"
+                  data-type={type.value}
                   checked={selectedTypes.includes(type.value)}
                   onChange={() => onTypeToggle(type.value)}
                   className="rounded border-gray-300 text-blue-600 focus:ring-blue-500"
@@ -93,6 +96,7 @@ export default function FilterSidebar({
                   if (!selectedTypes.includes(t.value)) onTypeToggle(t.value);
                 })
               }
+              data-help="types-all"
               className="text-xs text-blue-600 hover:underline"
             >
               Select All
@@ -104,6 +108,7 @@ export default function FilterSidebar({
                   if (selectedTypes.includes(t.value)) onTypeToggle(t.value);
                 })
               }
+              data-help="types-none"
               className="text-xs text-blue-600 hover:underline"
             >
               Clear All
@@ -119,6 +124,7 @@ export default function FilterSidebar({
               <label className="block text-xs text-gray-500 mb-1">From</label>
               <input
                 type="date"
+                data-help="date-from"
                 value={dateRange.from}
                 onChange={(e) =>
                   onDateRangeChange({ ...dateRange, from: e.target.value })
@@ -132,6 +138,7 @@ export default function FilterSidebar({
               <label className="block text-xs text-gray-500 mb-1">To</label>
               <input
                 type="date"
+                data-help="date-to"
                 value={dateRange.to}
                 onChange={(e) =>
                   onDateRangeChange({ ...dateRange, to: e.target.value })
@@ -148,10 +155,11 @@ export default function FilterSidebar({
         <div>
           <h3 className="text-sm font-medium text-gray-700 mb-3">Theater</h3>
           <div className="space-y-2">
-            <label className="flex items-center gap-2 cursor-pointer">
+            <label data-help="theater" className="flex items-center gap-2 cursor-pointer">
               <input
                 type="radio"
                 name="theater"
+                data-theater="all"
                 checked={selectedTheater === null}
                 onChange={() => onTheaterChange(null)}
                 className="text-blue-600 focus:ring-blue-500"
@@ -161,11 +169,13 @@ export default function FilterSidebar({
             {THEATERS.map((theater) => (
               <label
                 key={theater.value}
+                data-help="theater"
                 className="flex items-center gap-2 cursor-pointer"
               >
                 <input
                   type="radio"
                   name="theater"
+                  data-theater={theater.value}
                   checked={selectedTheater === theater.value}
                   onChange={() => onTheaterChange(theater.value)}
                   className="text-blue-600 focus:ring-blue-500"

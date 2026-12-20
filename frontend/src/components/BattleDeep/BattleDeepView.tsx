@@ -98,6 +98,7 @@ export default function BattleDeepView({ battleId, onClose }: BattleDeepViewProp
             {onClose && (
               <button
                 onClick={onClose}
+                data-help="deep-back"
                 className="p-2 rounded-lg hover:bg-slate-700 transition-colors"
                 title="Back to map"
               >

@@ -114,6 +114,7 @@ export default function BattlesBrowser({
           </h2>
           <button
             onClick={onClose}
+            data-help="panel-close"
             className="text-gray-400 hover:text-gray-600 text-xl leading-none"
           >
             ×
@@ -123,6 +124,7 @@ export default function BattlesBrowser({
         <input
           type="text"
           placeholder="Search by name, place, state, or year..."
+          data-help="battles-search"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           autoFocus
@@ -132,24 +134,28 @@ export default function BattlesBrowser({
         <div className="flex gap-1 mt-3">
           <button
             onClick={() => setFilterResult('all')}
+            data-help="battles-result" data-result="all"
             className={tabClass(filterResult === 'all', 'bg-gray-800 text-white', 'bg-gray-100 text-gray-600 hover:bg-gray-200')}
           >
             All ({events.length})
           </button>
           <button
             onClick={() => setFilterResult('union')}
+            data-help="battles-result" data-result="union"
             className={tabClass(filterResult === 'union', 'bg-blue-600 text-white', 'bg-blue-50 text-blue-700 hover:bg-blue-100')}
           >
             Union ({counts.union})
           </button>
           <button
             onClick={() => setFilterResult('confederate')}
+            data-help="battles-result" data-result="confederate"
             className={tabClass(filterResult === 'confederate', 'bg-gray-600 text-white', 'bg-gray-100 text-gray-600 hover:bg-gray-200')}
           >
             Confed. ({counts.confederate})
           </button>
           <button
             onClick={() => setFilterResult('other')}
+            data-help="battles-result" data-result="other"
             className={tabClass(filterResult === 'other', 'bg-amber-600 text-white', 'bg-amber-50 text-amber-700 hover:bg-amber-100')}
           >
             Other ({counts.other})
@@ -157,7 +163,7 @@ export default function BattlesBrowser({
         </div>
 
         {deepDiveCount > 0 && (
-          <label className="flex items-center gap-2 mt-3 text-sm text-gray-700 cursor-pointer select-none">
+          <label data-help="deep-dive-only" className="flex items-center gap-2 mt-3 text-sm text-gray-700 cursor-pointer select-none">
             <input
               type="checkbox"
               checked={deepDiveOnly}
@@ -181,6 +187,7 @@ export default function BattlesBrowser({
               <button
                 key={event.id}
                 onClick={() => onEventSelect(event.id)}
+                data-help="battle-row"
                 className={`w-full text-left p-3 hover:bg-gray-50 ${
                   event.id === selectedEventId ? 'bg-blue-50' : ''
                 }`}

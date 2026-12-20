@@ -41,6 +41,7 @@ export default function Header({
         <div className="flex-1 flex items-center gap-3">
           <a
             href="https://showcase.marty-mavis.workers.dev/"
+            data-help="showcase-link"
             title="All my apps"
             className="text-sm text-slate-300 hover:text-white hover:underline whitespace-nowrap"
           >
@@ -54,6 +55,7 @@ export default function Header({
           {/* Filter toggle button */}
           <button
             onClick={onToggleFilters}
+            data-help="filters-toggle"
             className={`px-3 py-2 rounded flex items-center gap-2 transition-colors ${
               showFilters
                 ? 'bg-blue-500 text-white'
@@ -80,6 +82,7 @@ export default function Header({
           {/* Info/Help button */}
           <button
             onClick={() => setShowInfoModal(true)}
+            data-help="about"
             className="px-3 py-2 rounded bg-slate-700 text-slate-300 hover:bg-slate-600 transition-colors"
             title="About"
           >

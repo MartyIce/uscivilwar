@@ -178,6 +178,7 @@ export default function EventDetail({ event, onDeepDive, onPersonClick }: EventD
                     <li key={i}>
                       <button
                         onClick={() => onPersonClick?.(name)}
+                        data-help="event-person"
                         className="text-blue-600 hover:text-blue-800 hover:underline text-left"
                       >
                         {name}
@@ -195,6 +196,7 @@ export default function EventDetail({ event, onDeepDive, onPersonClick }: EventD
                     <li key={i}>
                       <button
                         onClick={() => onPersonClick?.(name)}
+                        data-help="event-person"
                         className="text-gray-700 hover:text-gray-900 hover:underline text-left"
                       >
                         {name}
@@ -285,6 +287,7 @@ export default function EventDetail({ event, onDeepDive, onPersonClick }: EventD
           <div className="mt-4 pt-4 border-t border-gray-200">
             <button
               onClick={() => onDeepDive(deepBattleId)}
+              data-help="deep-dive"
               className="w-full py-3 px-4 bg-amber-500 hover:bg-amber-600 text-white font-medium rounded-lg transition-colors flex items-center justify-center gap-2"
             >
               <svg

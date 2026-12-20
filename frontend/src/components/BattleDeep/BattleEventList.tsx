@@ -122,6 +122,8 @@ export default function BattleEventList({
             <button
               key={event.id}
               onClick={() => onEventClick?.(event)}
+              data-help="deep-event"
+              data-located={hasLocation ? 'yes' : undefined}
               className={`w-full text-left p-3 border-l-4 transition-colors ${
                 styles.bg
               } ${styles.border} ${
