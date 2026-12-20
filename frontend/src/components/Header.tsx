@@ -38,7 +38,14 @@ export default function Header({
 
       <div className="px-4 py-2 flex items-center justify-between">
         {/* Left: topic switcher (hidden with a single topic) */}
-        <div className="flex-1">
+        <div className="flex-1 flex items-center gap-3">
+          <a
+            href="https://showcase.marty-mavis.workers.dev/"
+            title="All my apps"
+            className="text-sm text-slate-300 hover:text-white hover:underline whitespace-nowrap"
+          >
+            ← Showcase
+          </a>
           <TopicSwitcher topics={topics} currentId={topic.id} onChange={onTopicChange} />
         </div>
 
