@@ -6,6 +6,10 @@
       "text": "Go back to the showcase page that lists all of my apps."
     },
     {
+      "id": "account",
+      "text": "Sign in with Google, with the same account as my other apps. This map does not save anything to your account yet."
+    },
+    {
       "id": "topic",
       "text": "Pick which war the map, timeline, people and battles show. Your filters reset to that war's dates.",
       "options": {

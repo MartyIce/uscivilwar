@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import AccountSlot from './AccountSlot';
 import TopicSwitcher from './TopicSwitcher';
 import type { TopicConfig } from '../topics';
 
@@ -36,7 +37,7 @@ export default function Header({
         )}
       </div>
 
-      <div className="px-4 py-2 flex items-center justify-between">
+      <div className="px-4 py-2 flex flex-wrap items-center justify-between gap-2">
         {/* Left: topic switcher (hidden with a single topic) */}
         <div className="flex-1 flex items-center gap-3">
           <a
@@ -51,7 +52,7 @@ export default function Header({
         </div>
 
         {/* Right: Controls */}
-        <div className="flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-2">
           {/* Filter toggle button */}
           <button
             onClick={onToggleFilters}
@@ -100,6 +101,7 @@ export default function Header({
               />
             </svg>
           </button>
+          <AccountSlot />
         </div>
       </div>
 
