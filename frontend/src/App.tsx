@@ -317,6 +317,10 @@ function App({ topic, topics, onTopicChange }: AppProps) {
   useEffect(() => {
     if (!isPlaying) return;
 
+    // The showcase's account.js counts a running timeline as time in the app.
+    const account = (window as { ShowcaseAccount?: { playing?: (on: boolean) => void } }).ShowcaseAccount;
+    account?.playing?.(true);
+
     const interval = setInterval(() => {
       setCurrentDate((prev) => {
         const current = new Date(prev);
@@ -332,7 +336,10 @@ function App({ topic, topics, onTopicChange }: AppProps) {
       });
     }, 200); // Update every 200ms
 
-    return () => clearInterval(interval);
+    return () => {
+      clearInterval(interval);
+      account?.playing?.(false);
+    };
   }, [isPlaying, dateRange.to]);
 
   // Handle play/pause toggle
